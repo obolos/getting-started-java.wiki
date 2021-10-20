@@ -1,1 +1,0 @@
-https://www.jetbrains.com/ru-ru/idea/download/
