@@ -1,4 +1,6 @@
 
+## Руководство по запуску первого автотеста
+
 0. [Минимальные требования для запуска первого автотеста](https://github.com/qa-guru/getting-started/wiki/0.-Web-setup)
 1. [Установка JDK (Java SE Development Kit)](https://github.com/qa-guru/getting-started/wiki/1.-Install-JDK)
 2. [Установка Gradle](https://github.com/qa-guru/getting-started/wiki/2.-Install-Gradle)
